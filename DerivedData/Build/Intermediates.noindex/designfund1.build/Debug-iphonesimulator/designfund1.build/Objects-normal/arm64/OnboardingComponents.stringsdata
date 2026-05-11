@@ -1,0 +1,32 @@
+{
+  "source": "/Users/sabrinajiang/Desktop/designfund1/designfund1/Onboarding/OnboardingComponents.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "SELECT ROLE",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 191
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 194
+        }
+      }
+    ]
+  },
+  "version": 1
+}

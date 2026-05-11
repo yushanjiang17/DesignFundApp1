@@ -1,0 +1,88 @@
+{
+  "source": "/Users/sabrinajiang/Desktop/designfund1/designfund1/Onboarding/BackgroundView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Almost there. Your background helps us tailor\nyour experience.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "[ DESIGNER PATH ]",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "STEP 2 OF 3",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "BACKGROUND",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Your design",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 49
+        }
+      },
+      {
+        "comment": "",
+        "key": "background",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "PRIMARY DISCIPLINE",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 55
+        }
+      },
+      {
+        "comment": "",
+        "key": "DESIRED SUPPORT STYLE",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "SELECTED",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "SELECT PATH",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 123
+        }
+      }
+    ]
+  },
+  "version": 1
+}

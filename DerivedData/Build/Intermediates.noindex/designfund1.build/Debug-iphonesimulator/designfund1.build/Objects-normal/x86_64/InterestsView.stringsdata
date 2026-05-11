@@ -1,0 +1,96 @@
+{
+  "source": "/Users/sabrinajiang/Desktop/designfund1/designfund1/Onboarding/InterestsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "[ DESIGNER PATH ]",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "STEP 3 OF 3",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "INTERESTS",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "We'll curate your feed based on this.\nSelect at least three themes that\nresonate with your practice.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "What kinds of",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "projects do you",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "want to see?",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "PROJECT THEMES",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 57
+        }
+      },
+      {
+        "comment": "",
+        "key": "TARGET INSTITUTIONS",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 69
+        }
+      },
+      {
+        "comment": "",
+        "key": "OPTIONAL",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "SEE PROJECTS",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 85
+        }
+      }
+    ]
+  },
+  "version": 1
+}

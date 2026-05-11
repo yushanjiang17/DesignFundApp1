@@ -1,0 +1,23 @@
+{
+  "/Users/sabrinajiang/Desktop/designfund1/designfund1/Onboarding/OnboardingChrome.swift" : {
+    "const-values" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingChrome.swiftconstvalues",
+    "dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingChrome.d",
+    "diagnostics" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingChrome.dia",
+    "object" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingChrome.o",
+    "swift-dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingChrome.swiftdeps"
+  },
+  "/Users/sabrinajiang/Desktop/designfund1/designfund1/Onboarding/OnboardingComponents.swift" : {
+    "const-values" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingComponents.swiftconstvalues",
+    "dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingComponents.d",
+    "diagnostics" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingComponents.dia",
+    "object" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingComponents.o",
+    "swift-dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingComponents.swiftdeps"
+  },
+  "/Users/sabrinajiang/Desktop/designfund1/designfund1/Onboarding/OnboardingContainerView.swift" : {
+    "const-values" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingContainerView.swiftconstvalues",
+    "dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingContainerView.d",
+    "diagnostics" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingContainerView.dia",
+    "object" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingContainerView.o",
+    "swift-dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/arm64/OnboardingContainerView.swiftdeps"
+  }
+}

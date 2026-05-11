@@ -1,0 +1,40 @@
+{
+  "source": "/Users/sabrinajiang/Desktop/designfund1/designfund1/Onboarding/ConfirmationView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "[ SUCCESSFUL JOIN ]",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "You're in.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "Welcome to DesignFund — a\ncommunity of designers\nsupporting the next generation.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "VIEW PUBLIC PROFILE",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 62
+        }
+      }
+    ]
+  },
+  "version": 1
+}

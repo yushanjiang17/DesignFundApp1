@@ -1,0 +1,32 @@
+{
+  "source": "/Users/sabrinajiang/Desktop/designfund1/designfund1/PostOnboarding/Designer/DesignerMainTabView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Discover",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "Backed",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Profile",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 35
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,23 @@
+{
+  "/Users/sabrinajiang/Desktop/designfund1/designfund1/PostOnboarding/Designer/DesignerDiscoveryFlows.swift" : {
+    "const-values" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerDiscoveryFlows.swiftconstvalues",
+    "dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerDiscoveryFlows.d",
+    "diagnostics" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerDiscoveryFlows.dia",
+    "object" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerDiscoveryFlows.o",
+    "swift-dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerDiscoveryFlows.swiftdeps"
+  },
+  "/Users/sabrinajiang/Desktop/designfund1/designfund1/PostOnboarding/Designer/DesignerMainTabView.swift" : {
+    "const-values" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerMainTabView.swiftconstvalues",
+    "dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerMainTabView.d",
+    "diagnostics" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerMainTabView.dia",
+    "object" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerMainTabView.o",
+    "swift-dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/DesignerMainTabView.swiftdeps"
+  },
+  "/Users/sabrinajiang/Desktop/designfund1/designfund1/PostOnboarding/Student/ProjectDashboardView.swift" : {
+    "const-values" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/ProjectDashboardView.swiftconstvalues",
+    "dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/ProjectDashboardView.d",
+    "diagnostics" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/ProjectDashboardView.dia",
+    "object" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/ProjectDashboardView.o",
+    "swift-dependencies" : "/Users/sabrinajiang/Desktop/designfund1/DerivedData/Build/Intermediates.noindex/designfund1.build/Debug-iphonesimulator/designfund1.build/Objects-normal/x86_64/ProjectDashboardView.swiftdeps"
+  }
+}

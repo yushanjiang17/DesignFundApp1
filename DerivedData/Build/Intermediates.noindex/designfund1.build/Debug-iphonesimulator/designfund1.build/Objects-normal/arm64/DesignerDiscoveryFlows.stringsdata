@@ -1,0 +1,88 @@
+{
+  "source": "/Users/sabrinajiang/Desktop/designfund1/designfund1/PostOnboarding/Designer/DesignerDiscoveryFlows.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "FILTER BY",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "Projects you fund or mentor appear here.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 121
+        }
+      },
+      {
+        "comment": "",
+        "key": "FULLY FUNDED",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 159
+        }
+      },
+      {
+        "comment": "",
+        "key": "\"Supporting student-led design through mentorship and selective funding.\"",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "SETTINGS",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 198
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verification, payout, and notifications are managed outside this demo.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 202
+        }
+      },
+      {
+        "comment": "",
+        "key": "QUICK AMOUNT",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 246
+        }
+      },
+      {
+        "comment": "",
+        "key": "CONTRIBUTION RECEIVED",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 297
+        }
+      },
+      {
+        "comment": "",
+        "key": "OFFER SUBMITTED",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 376
+        }
+      },
+      {
+        "comment": "",
+        "key": "We’ll notify %@ when they’ve reviewed your offer.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 381
+        }
+      }
+    ]
+  },
+  "version": 1
+}

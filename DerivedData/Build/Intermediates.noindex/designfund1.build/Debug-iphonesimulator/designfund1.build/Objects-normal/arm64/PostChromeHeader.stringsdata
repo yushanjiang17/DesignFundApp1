@@ -1,0 +1,16 @@
+{
+  "source": "/Users/sabrinajiang/Desktop/designfund1/designfund1/PostOnboarding/Components/PostChromeHeader.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Profile",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 52
+        }
+      }
+    ]
+  },
+  "version": 1
+}

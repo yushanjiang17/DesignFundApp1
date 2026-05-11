@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>11</integer>
+	<key>logs</key>
+	<dict>
+		<key>58F64771-DBD7-4599-AFF5-20DE1641251B</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>58F64771-DBD7-4599-AFF5-20DE1641251B.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>1</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>2</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>designfund1 project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>designfund1</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project designfund1 with scheme designfund1</string>
+			<key>timeStartedRecording</key>
+			<real>799024353.67537606</real>
+			<key>timeStoppedRecording</key>
+			<real>799024359.36374295</real>
+			<key>title</key>
+			<string>Building project designfund1 with scheme designfund1</string>
+			<key>uniqueIdentifier</key>
+			<string>58F64771-DBD7-4599-AFF5-20DE1641251B</string>
+		</dict>
+		<key>F4BA0412-1BEC-4AC8-A15E-ECD760B5BBD5</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>F4BA0412-1BEC-4AC8-A15E-ECD760B5BBD5.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>1</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>2</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>designfund1 project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>designfund1</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project designfund1 with scheme designfund1</string>
+			<key>timeStartedRecording</key>
+			<real>799025666.62494898</real>
+			<key>timeStoppedRecording</key>
+			<real>799025674.42709303</real>
+			<key>title</key>
+			<string>Building project designfund1 with scheme designfund1</string>
+			<key>uniqueIdentifier</key>
+			<string>F4BA0412-1BEC-4AC8-A15E-ECD760B5BBD5</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,32 @@
+{
+  "source": "/Users/sabrinajiang/Desktop/designfund1/designfund1/Onboarding/RoleSelectionView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "I am a…",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "[\nNOTE\n]",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Mentors go through a verification\nprocess to maintain the institutional\nquality of the DESIGNFUND network.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 70
+        }
+      }
+    ]
+  },
+  "version": 1
+}
